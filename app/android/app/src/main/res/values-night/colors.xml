@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- other colors like colorPrimary, etc. might be here -->
+    <color name="green">#00FF00</color> <!-- A common hex code for green -->
+    <color name="bg">#FF1A1A1A</color>
+    <color name="midnightStone">#FF1A1A1A</color>
+    <color name="sanctuaryBrown">#FF4A3728</color>
+</resources>

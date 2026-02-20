@@ -1,0 +1,53 @@
+name: faith_compass
+description: "A Flutter app that provides biblical advice to users based on their questions."
+publish_to: 'none'
+version: 0.0.3+3
+
+environment:
+  sdk: ^3.9.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  speech_to_text: ^7.4.0-beta.6
+  intl: any
+  flutter_localizations:
+    sdk: flutter
+  provider: ^6.1.2
+  http: ^1.2.2
+  connectivity_plus: ^6.0.2
+  shared_preferences: ^2.3.2
+  sqflite: ^2.3.3
+  path: ^1.9.0
+  logger: ^2.6.2
+  flutter_tts: ^4.2.3
+  package_info_plus: ^8.0.0
+  in_app_purchase: ^3.1.13
+  device_info_plus: ^12.3.0
+  markdown: ^7.2.1
+  markdown_widget: ^2.0.0
+  flutter_dotenv: ^6.0.0
+  keyboard_detection: ^0.8.1
+  google_fonts: ^6.3.3
+  flutter_svg: ^2.0.10
+  uuid: ^4.5.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  integration_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  mockito: ^5.4.4
+  build_runner: ^2.4.9
+
+flutter:
+  uses-material-design: true
+  assets:
+    - .env
+    - assets/symbols/cross.svg
+    - assets/symbols/dove.svg
+    - assets/symbols/ichthys.svg
+    - assets/symbols/anchor.svg
+    - assets/symbols/bible.svg
+    - assets/symbols/cross_comp.svg

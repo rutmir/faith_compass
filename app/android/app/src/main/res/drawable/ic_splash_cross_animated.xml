@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Animated cross with gentle breathing/pulsing effect for faith-based app -->
+<animation-list xmlns:android="http://schemas.android.com/apk/res/android"
+    android:oneshot="false">
+    
+    <!-- Frame 1: Full opacity -->
+    <item android:duration="200">
+        <layer-list>
+            <item android:drawable="@drawable/ic_splash_cross" android:alpha="255" />
+        </layer-list>
+    </item>
+    
+    <!-- Frame 2: Slight fade -->
+    <item android:duration="200">
+        <layer-list>
+            <item android:drawable="@drawable/ic_splash_cross" android:alpha="205" />
+        </layer-list>
+    </item>
+    
+    <!-- Frame 3: More fade -->
+    <item android:duration="200">
+        <layer-list>
+            <item android:drawable="@drawable/ic_splash_cross" android:alpha="155" />
+        </layer-list>
+    </item>
+    
+    <!-- Frame 4: Mid fade -->
+    <item android:duration="200">
+        <layer-list>
+            <item android:drawable="@drawable/ic_splash_cross" android:alpha="105" />
+        </layer-list>
+    </item>
+    
+    <!-- Frame 5: More fade -->
+    <item android:duration="200">
+        <layer-list>
+            <item android:drawable="@drawable/ic_splash_cross" android:alpha="155" />
+        </layer-list>
+    </item>
+    
+    <!-- Frame 6: Slight fade -->
+    <item android:duration="200">
+        <layer-list>
+            <item android:drawable="@drawable/ic_splash_cross" android:alpha="205" />
+        </layer-list>
+    </item>
+    
+    <!-- Frame 7: Back to full opacity - completes the breathing cycle -->
+    <item android:duration="200">
+        <layer-list>
+            <item android:drawable="@drawable/ic_splash_cross" android:alpha="255" />
+        </layer-list>
+    </item>
+    
+</animation-list>

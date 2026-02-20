@@ -1,0 +1,45 @@
+.roo/
+.specify/
+.idea/
+# Flutter/Dart
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+build/
+flutter_*.png
+flutter_*.plist
+coverage/
+*.jar
+*.zip
+
+# Additional Flutter/Dart patterns
+.metadata
+*.iml
+pubspec.lock
+node_modules/
+
+# Additional required patterns
+*.lock
+*.log
+.env*
+ios/Flutter/Generated.xcconfig
+android/local.properties
+android/.gradle/
+android/build/
+android/app/build/
+android/app/.cxx/
+android/app/intermediates/
+android/app/generated/
+android/app/src/main/assets/flutter_assets/
+android/app/src/main/kotlin/com/example/faith_compass/MainActivity.kt
+app/lib/generated_plugin_registrant.dart
+
+linux/
+macos/
+web/
+windows/
+docs/
+

@@ -1,0 +1,24 @@
+# Docker patterns
+node_modules/
+.git/
+Dockerfile*
+.dockerignore
+*.log*
+.env*
+coverage/
+
+# Additional Docker/Node.js patterns
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.DS_Store
+Thumbs.db
+*.tmp
+*.swp
+.vscode/
+.idea/
+
+# Flutter/Dart patterns
+.dart_tool/
+build/
+pubspec.lock
